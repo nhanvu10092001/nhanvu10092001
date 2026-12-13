@@ -1,37 +1,24 @@
 ### Hi, I'm Nhan Vu 👋
 
-**AI Engineer** · Multi-Agent Systems · LLM / RAG · Computer Vision · Ho Chi Minh City, Vietnam
+I'm an AI engineer in Ho Chi Minh City with a background in math. At work I build LLM agents and retrieval systems that run in production. At university, where I'm doing an M.Sc. in Data Science at HCMUS, I research how to make vision transformers and retrievers cheaper without making them worse.
 
-I build production AI systems: LLM agents that call real tools, retrieval pipelines that keep answers grounded, and vision models that run on cheap hardware. I have 3+ years in industry and a background in mathematics. I'm currently doing a Master's in Data Science at the University of Science (VNU-HCM), where I work on self-supervised vision and efficient retrieval.
+- 🔨 Most of my days go into multi-agent systems: MCP tool servers, hybrid RAG, and trimming context so agents cost less and call the right tool.
+- 🔬 On the research side, I work on sparse attention, RL post-training for self-supervised ViTs, and distilling big-model agents into small ones.
+- 📟 I like it when models fit on small hardware, like a fall detector that runs on 2 CPU cores.
+- 🌱 Currently learning: efficient LLM inference and the optimization math behind it.
 
-**What I work on**
+Here's what I've built lately:
 
-- **Agents and tooling.** Multi-agent orchestration, MCP tool servers, and context and cost optimization for long-running agents.
-- **Retrieval.** Hybrid RAG (pgvector, full-text search, reranking) and agentic Graph RAG over knowledge graphs.
-- **Vision.** Detection, segmentation, video OCR and self-supervised ViTs, from research prototype to edge deployment.
-- **Serving and MLOps.** vLLM, FastAPI, Kafka workers, Langfuse observability and evaluation, Airflow, Docker.
+🦖 [**Dr. DINO**](https://github.com/nhanvu10092001/DINOv1): label-free RL post-training (Dr. GRPO) for DINO. It improves VOC2012 policy mIoU by 10.12% with zero extra parameters and trains in under 3 GB of VRAM. Built with teammates, and comes with a paper and slides.
 
-### Featured projects
+⚡ [**Sparse DINOv3**](https://github.com/nhanvu10092001/dinov3): each query attends to ~23 tokens instead of 201, segmentation quality is almost the same as dense, and a layer runs 14× faster on 10k×10k images.
 
-| Project | What it is | Highlights |
-|---|---|---|
-| [**DINOv1**](https://github.com/nhanvu10092001/DINOv1) | *Dr. DINO*: label-free RL post-training (Dr. GRPO) for self-supervised ViTs. Team project with paper and slides. | +10.12% VOC2012 policy mIoU · 83.98% linear probe · 0% parameter overhead · < 3 GB VRAM |
-| [**dinov3**](https://github.com/nhanvu10092001/dinov3) | Sparse DINOv3: sub-quadratic attention (region routing, learned indexers, Dynamic Top-*p*) for ViT-S/16 | ~23 instead of 201 keys per query · VOC mIoU 39.28% vs 39.47% dense · 14× faster per layer at 10k² |
-| [**graph_rag**](https://github.com/nhanvu10092001/graph_rag) | Agentic knowledge-graph retrieval (ARK) distilled from Gemini into Qwen3-0.6B with QLoRA | ~0.3 s/query on ~1.2 GB VRAM vs ~4.8 s for the teacher · BM25 beats dense retrieval by +9.3 pts Hit@1 (STaRK-Amazon) |
-| [**chatbot**](https://github.com/nhanvu10092001/chatbot) | Full-stack RAG and multi-agent assistant platform | Hybrid search + reranking, OCR ingestion, voice, CLIP search, MCP tools, Kafka workers, Langfuse tracing |
-| [**Anomaly-detection**](https://github.com/nhanvu10092001/Anomaly-detection) | Real-time multi-person fall detection on edge devices (3-stage INT8 ONNX cascade) | Runs on 2 CPU cores / 2 GB RAM · 94.7 KB classifier at 99.87% F1 · 9-container stack |
-| [**change_point_dec**](https://github.com/nhanvu10092001/change_point_dec) | PyTorch reimplementation of *Automatic change-point detection via deep learning* | Reproducible synthetic benchmarks + HASC human-activity data |
+🕸️ [**graph_rag**](https://github.com/nhanvu10092001/graph_rag): we taught a 0.6B model to explore knowledge graphs like Gemini does (ARK + QLoRA). It answers in ~0.3 s instead of ~4.8 s.
 
-### Tech
+💬 [**chatbot**](https://github.com/nhanvu10092001/chatbot): my full-stack playground for RAG and agents, with hybrid search, OCR ingestion, voice, CLIP search, MCP tools and Langfuse tracing.
 
-Python · Go · SQL — PyTorch · OpenCV · Hugging Face · vLLM — Multi-agent orchestration · MCP · pgvector · Langfuse — FastAPI · Kafka · Redis · PostgreSQL · ClickHouse · Elasticsearch · Docker · Airflow · MLflow · AWS
+🚨 [**Anomaly-detection**](https://github.com/nhanvu10092001/Anomaly-detection): real-time multi-person fall detection with an INT8 cascade on edge devices. The fall classifier is 94.7 KB.
 
-### Education
+📈 [**change_point_dec**](https://github.com/nhanvu10092001/change_point_dec): a reimplementation of *Automatic change-point detection via deep learning*, from paper to reproducible code.
 
-- **M.Sc. Data Science**, University of Science, VNU-HCM *(2025 – present)*
-- **B.Sc. Mathematics (Data Science)**, University of Science, VNU-HCM *(2019 – 2023)*
-- TOEIC 4 Skills: 600 (L&R) · 400 (S&W)
-
-### Contact
-
-[LinkedIn](https://linkedin.com/in/nhanvu1009) · [nhanvu10092001@gmail.com](mailto:nhanvu10092001@gmail.com)
+I'm best reached via [email](mailto:nhanvu10092001@gmail.com) or [LinkedIn](https://linkedin.com/in/nhanvu1009). I'm always happy to talk about agents, retrieval, or anything where the math actually matters.
